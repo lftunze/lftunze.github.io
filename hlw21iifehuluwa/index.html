@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hlw21iife葫芦娃官网_童年动画品牌_国产IP新表达</title>
+<meta name="description" content="hlw21iife葫芦娃官网是围绕葫芦娃七兄弟打造的动画品牌官方门户，提供作品资讯、角色档案、周边文创与活动专场，传承勇敢团结的童年力量。">
+<meta name="keywords" content="hlw21iife葫芦娃官网,葫芦娃,葫芦兄弟,国产动画,童年IP">
+<meta name="author" content="hlw21iife葫芦娃官网">
+<meta name="theme-color" content="#1f5fa8">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:title" content="hlw21iife葫芦娃官网_童年动画品牌_国产IP新表达">
+<meta property="og:description" content="围绕葫芦娃七兄弟打造的品牌官方门户：作品资讯、角色档案、周边文创与活动专场。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "hlw21iife葫芦娃官网",
+  "alternateName": "葫芦娃官方网站",
+  "url": "https://hlw21iife.example.com/",
+  "description": "hlw21iife葫芦娃官网是围绕葫芦娃七兄弟打造的动画品牌官方门户，提供作品资讯、角色档案、周边文创与活动专场。",
+  "foundingDate": "2026-12-03",
+  "logo": "https://images.unsplash.com/photo-1600091166971-7f9faad6c1e2?auto=format&fit=crop&w=200&q=60",
+  "sameAs": [
+    "https://weibo.com/",
+    "https://www.bilibili.com/"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5fa8;
+  --brand-deep:#123a6b;
+  --brand-light:#3f8bd8;
+  --accent:#f2a63b;
+  --accent-deep:#d4821a;
+  --ink:#1b2530;
+  --ink-soft:#3d4b5a;
+  --muted:#6b7a8c;
+  --line:#dbe4ee;
+  --bg:#f4f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,37,48,.09);
+  --shadow-lg:0 18px 48px rgba(27,37,48,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand-light)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.05rem,2.2vw,1.35rem);
+  letter-spacing:.3px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand-light),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(31,95,168,.35);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f1fb;color:var(--brand-deep);transform:translateY(-1px)}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.menu-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;line-height:1;cursor:pointer;color:var(--brand-deep);
+}
+@media (max-width:900px){
+  .menu-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.5rem 4%;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2e57 0%,#1f5fa8 55%,#3f8bd8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 12% 20%,rgba(242,166,59,.30),transparent 45%),
+    radial-gradient(circle at 85% 75%,rgba(255,255,255,.16),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0;
+}
+.hero-copy h1{
+  font-size:clamp(1.8rem,4.6vw,3rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero-copy h1 em{font-style:normal;color:var(--accent)}
+.hero-copy p{color:rgba(255,255,255,.9);margin:0 0 1.6rem;max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;border:2px solid transparent;
+  cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1a00}
+.btn-primary:hover{background:#ffb84d;transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,166,59,.4);color:#2a1a00}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);color:#fff}
+.hero-art{position:relative}
+.hero-art img{
+  border-radius:26px;box-shadow:var(--shadow-lg);
+  border:4px solid rgba(255,255,255,.35);
+  object-fit:cover;aspect-ratio:4/3;
+}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:#fff;color:var(--brand-deep);
+  padding:.6rem 1rem;border-radius:14px;font-size:.85rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 3rem}
+  .hero-art{order:-1}
+  .hero-badge{left:10px;bottom:12px}
+}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent-deep);background:#fdf1de;padding:.28rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.45rem,3.2vw,2.05rem);line-height:1.35;margin:0 0 .7rem}
+.sec-head p{color:var(--muted);margin:0}
+h3{font-size:1.1rem;line-height:1.5;margin:0 0 .5rem}
+
+/* ---------- search & filter ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 260px;max-width:420px}
+.search-box input{
+  width:100%;padding:.72rem 1rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 4px rgba(63,139,216,.16)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.86rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.tag-btn:hover{border-color:var(--brand-light);color:var(--brand-deep);transform:translateY(-1px)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-hint{font-size:.85rem;color:var(--muted);margin:0 0 1.4rem}
+.empty-Note{font-size:.9rem;color:var(--muted);display:none}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c3d8ee}
+.card-media{position:relative;overflow:hidden;background:#dbe6f3}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease;width:100%}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-meta{font-size:.78rem;color:var(--muted);letter-spacing:.02em}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.chip{
+  font-size:.74rem;color:var(--brand-deep);background:#e8f1fb;
+  padding:.16rem .6rem;border-radius:999px;font-weight:600;
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .78rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.act-btn:hover{border-color:var(--brand-light);color:var(--brand-deep);transform:translateY(-1px)}
+.act-btn.on[data-act="like"]{background:#fdeceb;border-color:#f3b6b2;color:#c0392b}
+.act-btn.on[data-act="fav"]{background:#fff5e2;border-color:#f0cd8b;color:var(--accent-deep)}
+
+/* ---------- about split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.split h2{margin-top:0}
+.split p{color:var(--ink-soft)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem;text-align:center}
+.stat strong{display:block;font-size:1.3rem;color:var(--brand-deep)}
+.stat span{font-size:.8rem;color:var(--muted)}
+@media (max-width:820px){
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .stat-row{grid-template-columns:1fr 1fr 1fr}
+}
+
+/* ---------- timeline / news ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;transition:box-shadow .25s,border-color .25s,transform .25s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c3d8ee;transform:translateY(-2px)}
+.news-date{
+  width:74px;flex:none;text-align:center;background:#e8f1fb;border-radius:12px;
+  padding:.55rem .3rem;color:var(--brand-deep);font-weight:700;line-height:1.25;
+}
+.news-date b{display:block;font-size:1.15rem}
+.news-date span{font-size:.72rem;font-weight:500;color:var(--muted)}
+.news-item p{margin:.35rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+.news-body{display:none;margin-top:.7rem;font-size:.9rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem}
+.news-item.open .news-body{display:block}
+.news-toggle{
+  margin-top:.6rem;border:none;background:none;color:var(--brand-deep);
+  font-size:.85rem;font-weight:600;cursor:pointer;padding:.2rem 0;
+}
+.news-toggle:hover{color:var(--accent-deep)}
+@media (max-width:560px){
+  .news-item{grid-template-columns:1fr}
+  .news-date{display:flex;gap:.5rem;align-items:baseline;width:auto;justify-content:flex-start;padding:.4rem .7rem}
+}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.8rem;max-width:860px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent-deep);font-weight:700;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.92rem}
+
+/* ---------- CTA band ---------- */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.band h2{color:#fff;margin-bottom:.5rem}
+.band p{color:rgba(255,255,255,.88);margin:0}
+.band-actions{display:flex;flex-direction:column;gap:.7rem}
+@media (max-width:760px){.band{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+.site-footer{background:#13263c;color:#c9d7e6;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#c9d7e6;transition:color .2s}
+.site-footer a:hover{color:var(--accent)}
+.site-footer p{font-size:.88rem;color:#9db2c8;margin:.4rem 0 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8ea4bc;
+}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* ---------- floating utils ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">葫</span>hlw21iife葫芦娃官网</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开或收起导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works" aria-current="true">作品资讯</a></li>
+        <li><a href="#roles">角色档案</a></li>
+        <li><a href="#goods">周边文创</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#news">动态速递</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1 id="hero-title">hlw21iife葫芦娃官网：让七个葫芦兄弟的<em>勇敢</em>走下屏幕</h1>
+        <p>这里是 hlw21iife葫芦娃官网的品牌首页。我们把葫芦娃的经典形象重新整理成清晰的角色档案、可查的作品年表与可参与的线下活动，让一代人的童年记忆变成看得见、摸得着的日常陪伴。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览作品资讯</a>
+          <a class="btn btn-ghost" href="#roles">查看角色档案</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=900&q=70" alt="hlw21iife葫芦娃官网品牌视觉：清晨光照下的竹叶与童年色彩意象" loading="eager" width="900" height="675">
+        <div class="hero-badge">葫芦娃品牌运营中心 · 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">作品与内容</span>
+        <h2 id="works-title">葫芦娃内容板块：从故事影像到主题企划</h2>
+        <p>hlw21iife葫芦娃官网按受众与形式梳理了品牌内容池。你可以用关键词搜索，也可以按标签筛选，快速找到想看的作品片段、主题短片与企划专题。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索葫芦娃内容</label>
+          <input id="searchInput" type="search" placeholder="搜索作品、角色或专题，例如：七兄弟、剪纸">
+        </div>
+        <div class="tags" role="group" aria-label="内容标签筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="动画">动画</button>
+          <button class="tag-btn" data-tag="专题">专题</button>
+          <button class="tag-btn" data-tag="亲子">亲子</button>
+          <button class="tag-btn" data-tag="活动">活动</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部内容，共 8 条。输入关键词可即时过滤。</p>
+
+      <div class="grid" id="cardGrid"></div>
+      <p class="empty-Note" id="emptyNote">没有匹配的内容，换一个关键词试试吧。</p>
+    </div>
+  </section>
+
+  <section id="roles" aria-labelledby="roles-title">
+    <div class="wrap split">
+      <div>
+        <span class="sec-kicker">角色档案</span>
+        <h2 id="roles-title">七个葫芦兄弟，七种性格，一种团结</h2>
+        <p>在 hlw21iife葫芦娃官网的角色档案中，红、橙、黄、绿、青、蓝、紫七个葫芦娃各自的能力与脾气都被完整保留。力大无穷的大娃、眼观千里的二娃、刀枪不入的三娃、吐水成江的四娃、吞吐火焰的五娃、来去无影的六娃，以及手握宝葫芦的七娃。</p>
+        <p>我们把这些设定整理成便于亲子沟通的讲述方式：每个能力背后都对应一种做事方法——勇敢、观察、坚韧、包容、热烈、机敏与担当。家长可以借角色讲故事，孩子可以在故事里找到自己的那一个。</p>
+        <p>角色档案同时记录服装配色、道具形制与出场场景，方便影迷核对细节，也为关注国产动画美术的研究者提供一份可参考的资料。</p>
+        <div class="stat-row">
+          <div class="stat"><strong>7</strong><span>位葫芦兄弟</span></div>
+          <div class="stat"><strong>26</strong><span>集经典影像</span></div>
+          <div class="stat"><strong>40+</strong><span>年观众陪伴</span></div>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="hlw21iife葫芦娃官网角色档案配图：色彩鲜艳的葫芦造型意象" loading="lazy" width="900" height="720">
+    </div>
+  </section>
+
+  <section id="goods" aria-labelledby="goods-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">品牌延展</span>
+        <h2 id="goods-title">葫芦娃周边与生活方式内容</h2>
+        <p>hlw21iife葫芦娃官网不只想讲述过去，也关心葫芦娃如何进入今天的生活。我们与设计师、手工工坊和校园社团合作，把葫芦娃形象转译为文具、布艺、绘本与展陈装置，让品牌以温和的方式出现在书桌和客厅。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=70" alt="葫芦娃主题剪纸文创的手作过程" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">手作</span>
+            <h3>剪纸工艺联名套装</h3>
+            <p>以葫芦叶片与传统纹样为灵感，附带剪刻工具与图解教程，适合亲子共同完成。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="葫芦娃主题绘本内页排版" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">阅读</span>
+            <h3>七兄弟绘本系列</h3>
+            <p>用大字号与温和色调重讲故事，每册聚焦一位兄弟的性格与能力成长。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="葫芦娃品牌主题展陈的灯光与装置" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">展陈</span>
+            <h3>葫芦藤主题沉浸展</h3>
+            <p>以藤蔓、山雾与光影搭建场景，观众沿路径依次遇见七位兄弟的专属空间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=70" alt="葫芦娃周边布艺与文具陈列" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="chip">文具</span>
+            <h3>校园文具限定款</h3>
+            <p>笔记本、书签与笔袋使用七色分区设计，封面标注角色性格关键词，便于挑选。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1502691876148-a84978e59af8?auto=format&fit=crop&w=900&q=70" alt="葫芦娃品牌故事配图：藤蔓与葫芦的生长意象" loading="lazy" width="900" height="720">
+      <div>
+        <span class="sec-kicker">品牌故事</span>
+        <h2 id="story-title">hlw21iife葫芦娃官网为什么值得被重建</h2>
+        <p>葫芦娃诞生的年代，影像资源稀缺，一部动画能反复看上许多遍。几十年后，孩子们的选择变多了，但葫芦娃留下的东西仍然清晰：遇到困难时不要躲，兄弟姐妹要互相扶。</p>
+        <p>hlw21iife葫芦娃官网由此确立三项原则。第一，讲清楚，不做过度神秘化的包装；第二，留住原味，角色设定与配色不随意更改；第三，往下走，把品牌从屏幕上请下来，进入课堂、社区与家庭。</p>
+        <p>我们相信，一个国产动画品牌的生命力不在于频繁曝光，而在于每一次出现都值得被认真对待。官网上的每一条资讯、每一份档案、每一场活动，都围绕这三个原则展开。</p>
+        <p>如果你愿意，可以从作品资讯开始逐页翻看；也可以直接在角色档案里挑一个最像自己的葫芦娃，作为继续了解这个品牌的入口。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">动态速递</span>
+        <h2 id="news-title">葫芦娃近期动态与活动日历</h2>
+        <p>点击每条动态右下方的按钮可展开完整说明。以下内容按 hlw21iife葫芦娃官网发布节奏整理，包含展映、亲子活动与内容更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><b>12</b><span>2026年3月</span></div>
+          <div>
+            <h3>春季亲子观影周启动报名</h3>
+            <p>面向家庭的经典片段放映与即时讲解，帮助孩子理解角色能力与性格的对应关系。</p>
+            <button class="news-toggle" type="button">展开详情</button>
+            <div class="news-body">观影周设置六个场次，每场放映后安排十分钟的讲解与互动问答。现场提供葫芦娃配色卡，孩子可完成自己的角色涂色作品并带走。报名面向亲子家庭开放，每场限四十组。</div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>21</b><span>2026年4月</span></div>
+          <div>
+            <h3>七兄弟绘本第四册完成内页校色</h3>
+            <p>聚焦蓝衣兄弟的绘本进入校色阶段，插画师手工修整了藤叶边缘的水墨层次。</p>
+            <button class="news-toggle" type="button">展开详情</button>
+            <div class="news-body">编辑团队调阅了早期美术资料，确认蓝衣角色的配色倾向偏沉稳，因此第四册整体降低了饱和度，避免印刷后出现偏紫。绘本采用圆角装帧，适合低龄儿童翻阅。</div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>08</b><span>2026年5月</span></div>
+          <div>
+            <h3>葫芦藤主题沉浸展公布路线图</h3>
+            <p>展览由七个空间串联，观众需沿路径依次遇见七个葫芦娃，完成全部空间可领取纪念书签。</p>
+            <button class="news-toggle" type="button">展开详情</button>
+            <div class="news-body">路线设计从一株藤蔓的根部开始，向上延伸到树冠。每个空间设置一个主要元素：山石、瀑布、洞穴、火光、云气、流水与宝葫芦。全程步行距离约二十分钟。</div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><b>19</b><span>2026年6月</span></div>
+          <div>
+            <h3>剪纸工艺联名套装开放预约</h3>
+            <p>与手工工坊合作的联名套装开始预约，首批附带图解教程与安全剪刻工具。</p>
+            <button class="news-toggle" type="button">展开详情</button>
+            <div class="news-body">套装包含七张角色线稿、两张装饰纹样与一套安全刀具，适合八岁以上儿童在成人陪同下使用。首席剪纸师傅录制了分步演示，官网预约后可查看视频链接。</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问答</span>
+        <h2 id="faq-title">关于 hlw21iife葫芦娃官网的常见问题</h2>
+        <p>以下问题来自官网留言与活动咨询，我们挑选出现频率较高的几条统一作答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>官网上的活动信息会持续更新吗？</summary>
+          <p>会。动态速递板块按发布节奏更新，涉及放映、展览与联名内容的通知都会提前公布具体安排，并在活动开始前提示报名截止时间。建议关注页面上的收藏与提醒功能。</p>
+        </details>
+        <details>
+          <summary>角色档案中的能力设定与早期影像一致吗？</summary>
+          <p>一致。我们逐项核对了七位兄弟的能力、服装主色与主要道具，不做额外增补。若资料中出现不同来源的版本差异，会在档案内注明出处，方便读者自行比较。</p>
+        </details>
+        <details>
+          <summary>亲子活动需要提前准备什么？</summary>
+          <p>现场会提供全部材料，家长只需带孩子准时到场。若参与剪纸或涂色环节，建议穿着便于活动的衣物，长发儿童请束发，以方便动手操作。</p>
+        </details>
+        <details>
+          <summary>联名周边是否支持批量订购？</summary>
+          <p>支持。学校、社区与亲子机构可在预约页面填写数量与用途说明，品牌运营中心会在三个工作日内回复具体安排。单件零售与批量订购使用同一套品控标准。</p>
+        </details>
+        <details>
+          <summary>如何向我方反馈问题或提供建议？</summary>
+          <p>可通过页面底部的留言入口提交内容，我们按主题分类整理。涉及资料勘误的反馈会优先处理，并在核实后更新到相应的作品资讯或角色档案中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="参与品牌活动">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>把葫芦娃的故事带到你的城市</h2>
+          <p>hlw21iife葫芦娃官网持续开放亲子观影、主题讲座与手工工坊的合作通道。无论你是学校、社区还是亲子空间，都可以提交意向，我们会安排专人对接。</p>
+        </div>
+        <div class="band-actions">
+          <a class="btn btn-primary" href="#news">查看活动日历</a>
+          <a class="btn btn-ghost" href="#roles">先从角色档案了解</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" aria-label="页脚">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>hlw21iife葫芦娃官网</h4>
+        <p>围绕葫芦娃七兄弟打造的动画品牌官方门户，提供作品资讯、角色档案、周边文创与活动专场，传承勇敢团结的童年力量。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">作品资讯</a></li>
+          <li><a href="#roles">角色档案</a></li>
+          <li><a href="#goods">周边文创</a></li>
+          <li><a href="#story">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#news">动态速递</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌服务</h4>
+        <ul>
+          <li><a href="#goods">联名与定制</a></li>
+          <li><a href="#news">活动报名咨询</a></li>
+          <li><a href="#faq">资料勘误反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 hlw21iife葫芦娃官网 · 葫芦娃品牌运营中心</span>
+      <span>页面内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(a){a.removeAttribute('aria-current')});
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 内容数据 ---------- */
+  var items = [
+    {
+      title:'七兄弟集结：经典片段重制版',
+      tag:'动画',
+      meta:'光影志 · 2026-02',
+      desc:'重新修复的经典片段，保留了原有的旁白节奏，画面细节更清晰，适合与家人一起重温。',
+      img:'https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=800&q=70',
+      alt:'葫芦兄弟经典片段重制版画面意象与山间色彩'
+    },
+    {
+      title:'大娃的力量从何而来',
+      tag:'专题',
+      meta:'角色解读 · 2026-03',
+      desc:'从力大无穷到扛起责任，专题梳理大娃出场场景中的细节，解释能力与性格如何互相支撑。',
+      img:'https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=800&q=70',
+      alt:'hlw21iife葫芦娃官网专题配图：力量主题的红色意象'
+    },
+    {
+      title:'六娃隐身术的视觉巧思',
+      tag:'专题',
+      meta:'美术笔记 · 2026-03',
+      desc:'当年动画如何用最朴素的方式表现隐身？我们拆解了几处关键帧的处理手法，还原创作思路。',
+      img:'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70',
+      alt:'葫芦娃六娃隐身场景的视觉处理意象'
+    },
+    {
+      title:'亲子共读：七兄弟绘本导读',
+      tag:'亲子',
+      meta:'家庭教育 · 2026-04',
+      desc:'绘本每一册对应一种性格，导读给出提问建议，帮助家长在共读时自然引导孩子表达想法。',
+      img:'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70',
+      alt:'亲子共读葫芦娃绘本的场景'
+    },
+    {
+      title:'春季亲子观影周报名开启',
+      tag:'活动',
+      meta:'线下活动 · 2026-03',
+      desc:'六个场次的经典片段放映与讲解，设置涂色互动环节，孩子可带走自己的角色配色作品。',
+      img:'https://images.unsplash.com/photo-1493676304819-0d7a8d026dcf?auto=format&fit=crop&w=800&q=70',
+      alt:'亲子观影活动的放映厅氛围'
+    },
+    {
+      title:'葫芦藤沉浸展：七个空间的动线',
+      tag:'活动',
+      meta:'展陈预告 · 2026-05',
+      desc:'从藤蔓根部到树冠，展览按角色顺序展开，观众沿路径依次遇见七位兄弟的专属空间。',
+      img:'https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=800&q=70',
+      alt:'葫芦藤主题沉浸展的灯光与路径设计'
+    },
+    {
+      title:'剪纸工艺联名套装图解教程',
+      tag:'亲子',
+      meta:'手作工坊 · 2026-06',
+      desc:'安全剪刻工具搭配线稿与纹样，附分步图解，适合在成人陪同下完成一组角色窗花。',
+      img:'https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70',
+      alt:'葫芦娃主题剪纸手作与工具特写'
+    },
+    {
+      title:'四娃吐水：一段被忽略的片段',
+      tag:'动画',
+      meta:'影像志 · 2026-07',
+      desc:'我们重新整理了四娃出场的水景段落，比对不同版本的镜头顺序，呈现补全后的观看路径。',
+      img:'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70',
+      alt:'葫芦娃四娃吐水水景段落的意象参考'
+    }
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var emptyNote = document.getElementById('emptyNote');
+  var hint = document.getElementById('filterHint');
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var activeTag = 'all';
+
+  function render(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    grid.innerHTML = '';
+    var shown = 0;
+    items.forEach(function(it, idx){
+      var matchTag = (activeTag === 'all') || (it.tag === activeTag);
+      var matchKw = !kw || (it.title + it.desc + it.tag + it.meta).toLowerCase().indexOf(kw) > -1;
+      if(!matchTag || !matchKw) return;
+      shown++;
+
+      var card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML =
+        '<div class="card-media"><img src="'+it.img+'" alt="'+it.alt+'" loading="lazy" width="800" height="500"></div>'+
+        '<div class="card-body">'+
+          '<span class="chip">'+it.tag+'</span>'+
+          '<h3>'+it.title+'</h3>'+
+          '<p class="card-meta">'+it.meta+'</p>'+
+          '<p>'+it.desc+'</p>'+
+          '<div class="card-actions">'+
+            '<button class="act-btn" data-act="like" type="button" aria-label="点赞 '+it.title+'">♡ 赞 <b class="like-num">12</b></button>'+
+            '<button class="act-btn" data-act="fav" type="button" aria-label="收藏 '+it.title+'">☆ 收藏</button>'+
+          '</div>'+
+        '</div>';
+
+      /* 交互：点赞 */
+      var likeBtn = card.querySelector('[data-act="like"]');
+      var likeNum = card.querySelector('.like-num');
+      var liked = false, baseLike = 12 + idx;
+      likeNum.textContent = baseLike;
+      likeBtn.addEventListener('click', function(){
+        liked = !liked;
+        likeNum.textContent = liked ? baseLike + 1 : baseLike;
+        likeBtn.classList.toggle('on', liked);
+        showToast(liked ? '已为「'+it.title+'」点赞' : '已取消点赞');
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      });
+
+      /* 交互：收藏状态切换 */
+      var favBtn = card.querySelector('[data-act="fav"]');
+      var faved = false;
+      favBtn.addEventListener('click', function(){
+        faved = !faved;
+        favBtn.classList.toggle('on', faved);
+        favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+        favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+        showToast(faved ? '已加入收藏夹' : '已取消收藏');
+      });
+
+      grid.appendChild(card);
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+    hint.textContent = '当前显示' + (shown === items.length ? '全部' : '筛选后') + '内容，共 ' + shown + ' 条。';
+  }
+
+  /* 搜索过滤 */
+  searchInput.addEventListener('input', render);
+
+  /* 标签筛选 */
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      render();
+    });
+  });
+
+  render();
+
+  /* ---------- 新闻展开 ---------- */
+  document.querySelectorAll('.news-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.news-item');
+      var open = item.classList.toggle('open');
+      btn.textContent = open ? '收起详情' : '展开详情';
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
